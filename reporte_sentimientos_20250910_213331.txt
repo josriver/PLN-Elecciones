@@ -1,0 +1,54 @@
+
+🗳️ REPORTE DE ANÁLISIS DE SENTIMIENTOS
+Elecciones Bolivia 2025 - Segunda Vuelta
+Fecha: 2025-09-10 21:33:31
+========================================================
+
+📊 RESUMEN GENERAL:
+• Total de posts analizados: 728
+• Posts sobre Rodrigo Paz: 240
+• Posts sobre Jorge Quiroga: 308
+• Sentimiento promedio general: 0.018
+
+📈 DISTRIBUCIÓN DE SENTIMIENTOS:
+• Positivos: 72 (9.9%)
+• Negativos: 33 (4.5%)
+• Neutrales: 623 (85.6%)
+
+🎯 ANÁLISIS POR CANDIDATO:
+
+RODRIGO PAZ PEREIRA:
+• Posts encontrados: 240
+• Sentimiento promedio: 0.018
+• % Positivo: 10.4%
+• % Negativo: 5.0%
+• % Neutral: 84.6%
+• Score promedio: 22.8
+
+JORGE "TUTO" QUIROGA:
+• Posts encontrados: 308
+• Sentimiento promedio: 0.032
+• % Positivo: 13.3%
+• % Negativo: 5.2%
+• % Neutral: 81.5%
+• Score promedio: 24.6
+
+📅 ÚLTIMOS 7 DÍAS:
+• Posts recientes: 32
+• Sentimiento promedio: 0.059
+• Tendencia: 📈 Positiva
+
+🔤 PALABRAS MÁS FRECUENTES:
+para(393), bolivia(299), como(241), pero(223), tuto(176), elecciones(146), este(136), samuel(131)
+
+💡 INSIGHTS CLAVE:
+1. Jorge Quiroga tiene mejor sentimiento promedio (0.032 vs 0.018)
+2. Sentimiento general de la conversación: positivo
+3. Nivel de participación: 728 posts analizados
+
+🎯 RECOMENDACIONES:
+
+📊 ESTADÍSTICAS TÉCNICAS:
+• Rango de fechas: 2024-09-11 13:02:43 a 2025-09-10 21:40:00
+• Subjetividad promedio: 0.175
+• Desviación estándar sentimiento: 0.156

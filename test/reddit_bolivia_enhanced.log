@@ -1,0 +1,229 @@
+2025-09-10 15:41:54,471 - INFO - ✅ Conectado a Reddit como aplicación: AnalisisElec/0.1 by Extreme-Nectarine-62
+2025-09-10 15:41:54,472 - INFO - 🔍 Modo de solo lectura: True
+2025-09-10 15:41:54,473 - INFO - 🚀 INICIANDO RECOLECCIÓN MASIVA
+2025-09-10 15:41:54,474 - INFO - ======================================================================
+2025-09-10 15:41:54,474 - INFO - 📝 Total de términos de búsqueda generados: 85
+2025-09-10 15:41:54,474 - INFO - 🎯 Subreddits objetivo: 31
+2025-09-10 15:41:54,474 - INFO - 🔍 Términos de búsqueda: 85
+2025-09-10 15:41:54,475 - INFO - ⚙️ Configuración: {'max_posts_per_subreddit': 300, 'max_posts_per_search': 150, 'time_filters': ['month', 'week', 'all'], 'sort_methods': ['new', 'hot', 'top', 'relevance'], 'min_text_length': 5, 'max_age_days': 90, 'enable_comments': True, 'max_comments_per_post': 50}
+2025-09-10 15:41:54,475 - INFO - ======================================================================
+2025-09-10 15:41:54,475 - INFO - 📍 [1/31] Procesando r/chile
+2025-09-10 15:41:54,476 - INFO - 🔍 Buscando en r/chile
+2025-09-10 15:43:50,004 - INFO -   ✅ 27 posts relevantes de r/chile
+2025-09-10 15:43:50,005 - INFO -   📊 Total: 27 posts | Relevantes: 27
+2025-09-10 15:43:53,009 - INFO - 📍 [2/31] Procesando r/BOLIVIA
+2025-09-10 15:43:53,010 - INFO - 🔍 Buscando en r/BOLIVIA
+2025-09-10 15:46:02,539 - INFO -   ✅ 177 posts relevantes de r/BOLIVIA
+2025-09-10 15:46:02,540 - INFO -   📊 Total: 177 posts | Relevantes: 171
+2025-09-10 15:46:05,555 - INFO - 📍 [3/31] Procesando r/Democracy
+2025-09-10 15:46:05,556 - INFO - 🔍 Buscando en r/Democracy
+2025-09-10 15:48:00,115 - INFO -   ✅ 1 posts relevantes de r/Democracy
+2025-09-10 15:48:00,115 - INFO -   📊 Total: 1 posts | Relevantes: 1
+2025-09-10 15:48:03,120 - INFO - 📍 [4/31] Procesando r/southamerica
+2025-09-10 15:48:03,120 - INFO - 🔍 Buscando en r/southamerica
+2025-09-10 15:48:03,406 - WARNING - ⚠️ Error en búsqueda 'candidatos presidenciales bolivia' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:03,667 - WARNING - ⚠️ Error en búsqueda 'urnas bolivia' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:03,925 - WARNING - ⚠️ Error en búsqueda '#adn' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:04,170 - WARNING - ⚠️ Error en búsqueda 'rodrigo' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:04,425 - WARNING - ⚠️ Error en búsqueda '#pazbolivia' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:04,668 - WARNING - ⚠️ Error en búsqueda 'el rodrigo' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:04,920 - WARNING - ⚠️ Error en búsqueda 'paz zamora' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:05,167 - WARNING - ⚠️ Error en búsqueda 'encuestas bolivia' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:05,431 - WARNING - ⚠️ Error en búsqueda 'jorge tuto' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:05,677 - WARNING - ⚠️ Error en búsqueda 'alianza democratica' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:05,988 - WARNING - ⚠️ Error en búsqueda 'debate presidencial bolivia' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:06,232 - WARNING - ⚠️ Error en búsqueda 'rodrigo paz' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:06,491 - WARNING - ⚠️ Error en búsqueda 'mir' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:06,733 - WARNING - ⚠️ Error en búsqueda 'ballotage 2024' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:06,979 - WARNING - ⚠️ Error en búsqueda '#mir' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:07,227 - WARNING - ⚠️ Error en búsqueda 'tuto' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:07,475 - WARNING - ⚠️ Error en búsqueda '#tutogana' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:07,721 - WARNING - ⚠️ Error en búsqueda 'bolivia elecciones' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:07,971 - WARNING - ⚠️ Error en búsqueda 'quiroga presidente' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:08,225 - WARNING - ⚠️ Error en búsqueda 'resultados bolivia' en r/southamerica: received 403 HTTP response
+2025-09-10 15:48:08,482 - WARNING - ⚠️ Error en feeds de r/southamerica: received 403 HTTP response
+2025-09-10 15:48:08,483 - INFO -   ✅ 0 posts relevantes de r/southamerica
+2025-09-10 15:48:08,484 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 15:48:11,487 - INFO - 📍 [5/31] Procesando r/internationalnews
+2025-09-10 15:48:11,487 - INFO - 🔍 Buscando en r/internationalnews
+2025-09-10 15:50:06,359 - INFO -   ✅ 1 posts relevantes de r/internationalnews
+2025-09-10 15:50:06,360 - INFO -   📊 Total: 1 posts | Relevantes: 1
+2025-09-10 15:50:09,374 - INFO - 📍 [6/31] Procesando r/Colombia
+2025-09-10 15:50:09,374 - INFO - 🔍 Buscando en r/Colombia
+2025-09-10 15:52:03,415 - INFO -   ✅ 7 posts relevantes de r/Colombia
+2025-09-10 15:52:03,416 - INFO -   📊 Total: 7 posts | Relevantes: 7
+2025-09-10 15:52:06,417 - INFO - 📍 [7/31] Procesando r/politics
+2025-09-10 15:52:06,418 - INFO - 🔍 Buscando en r/politics
+2025-09-10 15:53:58,230 - INFO -   ✅ 1 posts relevantes de r/politics
+2025-09-10 15:53:58,231 - INFO -   📊 Total: 1 posts | Relevantes: 1
+2025-09-10 15:54:01,245 - INFO - 📍 [8/31] Procesando r/peru
+2025-09-10 15:54:01,246 - INFO - 🔍 Buscando en r/peru
+2025-09-10 15:55:55,324 - INFO -   ✅ 5 posts relevantes de r/peru
+2025-09-10 15:55:55,325 - INFO -   📊 Total: 5 posts | Relevantes: 4
+2025-09-10 15:55:58,325 - INFO - 📍 [9/31] Procesando r/PoliticalDiscussion
+2025-09-10 15:55:58,326 - INFO - 🔍 Buscando en r/PoliticalDiscussion
+2025-09-10 15:57:50,827 - INFO -   ✅ 0 posts relevantes de r/PoliticalDiscussion
+2025-09-10 15:57:50,828 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 15:57:53,834 - INFO - 📍 [10/31] Procesando r/AskLatinAmerica
+2025-09-10 15:57:53,835 - INFO - 🔍 Buscando en r/AskLatinAmerica
+2025-09-10 15:59:47,565 - INFO -   ✅ 2 posts relevantes de r/AskLatinAmerica
+2025-09-10 15:59:47,566 - INFO -   📊 Total: 2 posts | Relevantes: 2
+2025-09-10 15:59:50,577 - INFO - 📍 [11/31] Procesando r/asklatinamerica
+2025-09-10 15:59:50,578 - INFO - 🔍 Buscando en r/asklatinamerica
+2025-09-10 16:01:41,381 - INFO -   ✅ 2 posts relevantes de r/asklatinamerica
+2025-09-10 16:01:41,382 - INFO -   📊 Total: 2 posts | Relevantes: 2
+2025-09-10 16:01:44,384 - INFO - 📍 [12/31] Procesando r/republicans
+2025-09-10 16:01:44,385 - INFO - 🔍 Buscando en r/republicans
+2025-09-10 16:03:37,520 - INFO -   ✅ 0 posts relevantes de r/republicans
+2025-09-10 16:03:37,521 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:03:40,525 - INFO - 📍 [13/31] Procesando r/bolivia
+2025-09-10 16:03:40,526 - INFO - 🔍 Buscando en r/bolivia
+2025-09-10 16:05:47,644 - INFO -   ✅ 177 posts relevantes de r/bolivia
+2025-09-10 16:05:47,644 - INFO -   📊 Total: 177 posts | Relevantes: 171
+2025-09-10 16:05:50,659 - INFO - 📍 [14/31] Procesando r/worldnews
+2025-09-10 16:05:50,660 - INFO - 🔍 Buscando en r/worldnews
+2025-09-10 16:07:42,933 - INFO -   ✅ 0 posts relevantes de r/worldnews
+2025-09-10 16:07:42,934 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:07:45,947 - INFO - 📍 [15/31] Procesando r/Bolivia
+2025-09-10 16:07:45,948 - INFO - 🔍 Buscando en r/Bolivia
+2025-09-10 16:09:51,368 - INFO -   ✅ 177 posts relevantes de r/Bolivia
+2025-09-10 16:09:51,370 - INFO -   📊 Total: 177 posts | Relevantes: 171
+2025-09-10 16:09:54,378 - INFO - 📍 [16/31] Procesando r/Spanish
+2025-09-10 16:09:54,379 - INFO - 🔍 Buscando en r/Spanish
+2025-09-10 16:11:48,899 - INFO -   ✅ 3 posts relevantes de r/Spanish
+2025-09-10 16:11:48,900 - INFO -   📊 Total: 3 posts | Relevantes: 3
+2025-09-10 16:11:51,903 - INFO - 📍 [17/31] Procesando r/news
+2025-09-10 16:11:51,904 - INFO - 🔍 Buscando en r/news
+2025-09-10 16:13:44,216 - INFO -   ✅ 0 posts relevantes de r/news
+2025-09-10 16:13:44,217 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:13:47,222 - INFO - 📍 [18/31] Procesando r/Paraguay
+2025-09-10 16:13:47,223 - INFO - 🔍 Buscando en r/Paraguay
+2025-09-10 16:15:42,326 - INFO -   ✅ 4 posts relevantes de r/Paraguay
+2025-09-10 16:15:42,327 - INFO -   📊 Total: 4 posts | Relevantes: 4
+2025-09-10 16:15:45,343 - INFO - 📍 [19/31] Procesando r/latinoamerica
+2025-09-10 16:15:45,344 - INFO - 🔍 Buscando en r/latinoamerica
+2025-09-10 16:17:39,056 - INFO -   ✅ 1 posts relevantes de r/latinoamerica
+2025-09-10 16:17:39,057 - INFO -   📊 Total: 1 posts | Relevantes: 0
+2025-09-10 16:17:42,071 - INFO - 📍 [20/31] Procesando r/LatinAmericaPolitics
+2025-09-10 16:17:42,071 - INFO - 🔍 Buscando en r/LatinAmericaPolitics
+2025-09-10 16:17:42,307 - WARNING - ⚠️ Error en búsqueda 'candidatos presidenciales bolivia' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:42,527 - WARNING - ⚠️ Error en búsqueda 'urnas bolivia' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:42,743 - WARNING - ⚠️ Error en búsqueda '#adn' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:42,963 - WARNING - ⚠️ Error en búsqueda 'rodrigo' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:43,182 - WARNING - ⚠️ Error en búsqueda '#pazbolivia' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:43,401 - WARNING - ⚠️ Error en búsqueda 'el rodrigo' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:43,612 - WARNING - ⚠️ Error en búsqueda 'paz zamora' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:43,829 - WARNING - ⚠️ Error en búsqueda 'encuestas bolivia' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:44,046 - WARNING - ⚠️ Error en búsqueda 'jorge tuto' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:44,269 - WARNING - ⚠️ Error en búsqueda 'alianza democratica' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:44,490 - WARNING - ⚠️ Error en búsqueda 'debate presidencial bolivia' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:44,702 - WARNING - ⚠️ Error en búsqueda 'rodrigo paz' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:44,921 - WARNING - ⚠️ Error en búsqueda 'mir' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:45,134 - WARNING - ⚠️ Error en búsqueda 'ballotage 2024' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:45,352 - WARNING - ⚠️ Error en búsqueda '#mir' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:45,578 - WARNING - ⚠️ Error en búsqueda 'tuto' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:45,792 - WARNING - ⚠️ Error en búsqueda '#tutogana' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:46,008 - WARNING - ⚠️ Error en búsqueda 'bolivia elecciones' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:46,229 - WARNING - ⚠️ Error en búsqueda 'quiroga presidente' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:46,445 - WARNING - ⚠️ Error en búsqueda 'resultados bolivia' en r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:46,662 - WARNING - ⚠️ Error en feeds de r/LatinAmericaPolitics: Redirect to /subreddits/search
+2025-09-10 16:17:46,662 - INFO -   ✅ 0 posts relevantes de r/LatinAmericaPolitics
+2025-09-10 16:17:46,662 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:17:49,668 - INFO - 📍 [21/31] Procesando r/es
+2025-09-10 16:17:49,669 - INFO - 🔍 Buscando en r/es
+2025-09-10 16:19:41,861 - INFO -   ✅ 2 posts relevantes de r/es
+2025-09-10 16:19:41,862 - INFO -   📊 Total: 2 posts | Relevantes: 2
+2025-09-10 16:19:44,873 - INFO - 📍 [22/31] Procesando r/argentina
+2025-09-10 16:19:44,874 - INFO - 🔍 Buscando en r/argentina
+2025-09-10 16:21:39,687 - INFO -   ✅ 23 posts relevantes de r/argentina
+2025-09-10 16:21:39,688 - INFO -   📊 Total: 23 posts | Relevantes: 22
+2025-09-10 16:21:42,692 - INFO - 📍 [23/31] Procesando r/Elections
+2025-09-10 16:21:42,693 - INFO - 🔍 Buscando en r/Elections
+2025-09-10 16:23:34,083 - INFO -   ✅ 0 posts relevantes de r/Elections
+2025-09-10 16:23:34,084 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:23:37,099 - INFO - 📍 [24/31] Procesando r/Vote
+2025-09-10 16:23:37,101 - INFO - 🔍 Buscando en r/Vote
+2025-09-10 16:23:37,352 - WARNING - ⚠️ Error en búsqueda 'candidatos presidenciales bolivia' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:37,590 - WARNING - ⚠️ Error en búsqueda 'urnas bolivia' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:37,837 - WARNING - ⚠️ Error en búsqueda '#adn' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:38,080 - WARNING - ⚠️ Error en búsqueda 'rodrigo' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:38,344 - WARNING - ⚠️ Error en búsqueda '#pazbolivia' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:38,576 - WARNING - ⚠️ Error en búsqueda 'el rodrigo' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:38,839 - WARNING - ⚠️ Error en búsqueda 'paz zamora' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:39,106 - WARNING - ⚠️ Error en búsqueda 'encuestas bolivia' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:39,360 - WARNING - ⚠️ Error en búsqueda 'jorge tuto' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:39,607 - WARNING - ⚠️ Error en búsqueda 'alianza democratica' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:39,851 - WARNING - ⚠️ Error en búsqueda 'debate presidencial bolivia' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:40,095 - WARNING - ⚠️ Error en búsqueda 'rodrigo paz' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:40,334 - WARNING - ⚠️ Error en búsqueda 'mir' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:40,591 - WARNING - ⚠️ Error en búsqueda 'ballotage 2024' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:41,328 - WARNING - ⚠️ Error en búsqueda '#mir' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:42,055 - WARNING - ⚠️ Error en búsqueda 'tuto' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:42,292 - WARNING - ⚠️ Error en búsqueda '#tutogana' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:42,539 - WARNING - ⚠️ Error en búsqueda 'bolivia elecciones' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:42,788 - WARNING - ⚠️ Error en búsqueda 'quiroga presidente' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:43,035 - WARNING - ⚠️ Error en búsqueda 'resultados bolivia' en r/Vote: received 404 HTTP response
+2025-09-10 16:23:43,292 - WARNING - ⚠️ Error en feeds de r/Vote: received 404 HTTP response
+2025-09-10 16:23:43,293 - INFO -   ✅ 0 posts relevantes de r/Vote
+2025-09-10 16:23:43,294 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:23:46,305 - INFO - 📍 [25/31] Procesando r/Ecuador
+2025-09-10 16:23:46,306 - INFO - 🔍 Buscando en r/Ecuador
+2025-09-10 16:25:39,855 - INFO -   ✅ 2 posts relevantes de r/Ecuador
+2025-09-10 16:25:39,856 - INFO -   📊 Total: 2 posts | Relevantes: 2
+2025-09-10 16:25:42,862 - INFO - 📍 [26/31] Procesando r/uruguay
+2025-09-10 16:25:42,862 - INFO - 🔍 Buscando en r/uruguay
+2025-09-10 16:27:35,499 - INFO -   ✅ 7 posts relevantes de r/uruguay
+2025-09-10 16:27:35,500 - INFO -   📊 Total: 7 posts | Relevantes: 6
+2025-09-10 16:27:38,512 - INFO - 📍 [27/31] Procesando r/redditores
+2025-09-10 16:27:38,513 - INFO - 🔍 Buscando en r/redditores
+2025-09-10 16:29:30,814 - INFO -   ✅ 0 posts relevantes de r/redditores
+2025-09-10 16:29:30,814 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:29:33,828 - INFO - 📍 [28/31] Procesando r/SouthAmerica
+2025-09-10 16:29:33,829 - INFO - 🔍 Buscando en r/SouthAmerica
+2025-09-10 16:29:34,113 - WARNING - ⚠️ Error en búsqueda 'candidatos presidenciales bolivia' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:34,377 - WARNING - ⚠️ Error en búsqueda 'urnas bolivia' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:34,634 - WARNING - ⚠️ Error en búsqueda '#adn' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:34,880 - WARNING - ⚠️ Error en búsqueda 'rodrigo' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:35,130 - WARNING - ⚠️ Error en búsqueda '#pazbolivia' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:35,373 - WARNING - ⚠️ Error en búsqueda 'el rodrigo' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:36,009 - WARNING - ⚠️ Error en búsqueda 'paz zamora' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:36,252 - WARNING - ⚠️ Error en búsqueda 'encuestas bolivia' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:36,496 - WARNING - ⚠️ Error en búsqueda 'jorge tuto' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:36,753 - WARNING - ⚠️ Error en búsqueda 'alianza democratica' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:37,006 - WARNING - ⚠️ Error en búsqueda 'debate presidencial bolivia' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:37,250 - WARNING - ⚠️ Error en búsqueda 'rodrigo paz' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:37,497 - WARNING - ⚠️ Error en búsqueda 'mir' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:38,127 - WARNING - ⚠️ Error en búsqueda 'ballotage 2024' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:38,372 - WARNING - ⚠️ Error en búsqueda '#mir' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:38,618 - WARNING - ⚠️ Error en búsqueda 'tuto' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:38,859 - WARNING - ⚠️ Error en búsqueda '#tutogana' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:39,101 - WARNING - ⚠️ Error en búsqueda 'bolivia elecciones' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:39,340 - WARNING - ⚠️ Error en búsqueda 'quiroga presidente' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:39,622 - WARNING - ⚠️ Error en búsqueda 'resultados bolivia' en r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:39,873 - WARNING - ⚠️ Error en feeds de r/SouthAmerica: received 403 HTTP response
+2025-09-10 16:29:39,874 - INFO -   ✅ 0 posts relevantes de r/SouthAmerica
+2025-09-10 16:29:39,875 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:29:42,889 - INFO - 📍 [29/31] Procesando r/LatinAmerica
+2025-09-10 16:29:42,889 - INFO - 🔍 Buscando en r/LatinAmerica
+2025-09-10 16:31:37,613 - INFO -   ✅ 0 posts relevantes de r/LatinAmerica
+2025-09-10 16:31:37,613 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:31:40,630 - INFO - 📍 [30/31] Procesando r/democrats
+2025-09-10 16:31:40,631 - INFO - 🔍 Buscando en r/democrats
+2025-09-10 16:33:35,020 - INFO -   ✅ 0 posts relevantes de r/democrats
+2025-09-10 16:33:35,021 - INFO -   📊 Total: 0 posts | Relevantes: 0
+2025-09-10 16:33:38,026 - INFO - 📍 [31/31] Procesando r/brasil
+2025-09-10 16:33:38,026 - INFO - 🔍 Buscando en r/brasil
+2025-09-10 16:35:32,660 - INFO -   ✅ 12 posts relevantes de r/brasil
+2025-09-10 16:35:32,661 - INFO -   📊 Total: 12 posts | Relevantes: 12
+2025-09-10 16:35:35,764 - INFO - ======================================================================
+2025-09-10 16:35:35,764 - INFO - 🎉 RECOLECCIÓN COMPLETADA
+2025-09-10 16:35:35,765 - INFO - ======================================================================
+2025-09-10 16:35:35,766 - INFO - 📊 Posts iniciales: 631
+2025-09-10 16:35:35,766 - INFO - 📊 Posts únicos y relevantes: 270
+2025-09-10 16:35:35,767 - INFO - 🎯 Enfocados en Tuto: 69
+2025-09-10 16:35:35,767 - INFO - 🎯 Enfocados en Rodrigo: 78
+2025-09-10 16:35:35,768 - INFO - 🎯 Mencionan ambos: 5
+2025-09-10 16:35:35,768 - INFO - 🔄 API calls realizadas: 631
+2025-09-10 16:35:35,769 - INFO - ⚠️ Errores encontrados: 0
+2025-09-10 16:35:35,769 - INFO - ⏱️ Tiempo total: 0:53:41.296388
+2025-09-10 16:35:35,799 - ERROR - ❌ Error guardando datos: No module named 'xlsxwriter'
